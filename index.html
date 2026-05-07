@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Хайповый проект</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<video autoplay loop muted playsinline class="video-bg">
+    <source src="15769957567228.mp4" type="video/mp4">
+</video>
+<div class="container">
+    <div id="authScreen" class="screen">
+        <div class="auth-card">
+            <h1>RE-FLEX ARENA</h1>
+            <p>розовая игра на реакцию</p>
+            <input type="text" id="playerName" placeholder="твоё имя" maxlength="15">
+            <button id="enterBtn">Войти</button>
+        </div>
+    </div>
+
+    <div id="gameScreen" class="screen" style="display: none;">
+        <div class="game-header">
+            <div class="player-name"> <span id="currentPlayer">---</span></div>
+            <div class="stats">
+                <div>Здоровье: <span id="health">100</span>%</div>
+                <div>Очки: <span id="score">0</span></div>
+                <div>Реакция: <span id="lastReaction">-</span> мс</div>
+            </div>
+        </div>
+
+        <div id="arena" class="arena">
+            <div class="start-message">нажми СТАРТ чтобы начать</div>
+        </div>
+
+        <div class="game-controls">
+            <button id="startBtn" class="btn-start"> СТАРТ</button>
+            <button id="logoutBtn" class="btn-logout"> Выйти</button>
+            <div class="difficulty-selector">
+                <span>сложность:</span>
+                <button data-diff="easy" class="diff-btn">легко</button>
+                <button data-diff="medium" class="diff-btn active">средне</button>
+                <button data-diff="hard" class="diff-btn">сложно</button>
+            </div>
+        </div>
+
+        <div class="leaderboard">
+            <h3>ТАБЛИЦА ЛИДЕРОВ </h3>
+            <ol id="leaderboardList">
+                <li>нет данных</li>
+            </ol>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

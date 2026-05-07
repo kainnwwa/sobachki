@@ -1,0 +1,177 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.video-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+.container {
+    width: 100%;
+    max-width: 800px;
+    position: relative;
+    z-index: 1;
+}
+
+.screen {
+    background: rgba(255,224,240,0.9);
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.auth-card {
+    text-align: center;
+}
+
+.auth-card h1 {
+    color: #cc0066;
+    margin-bottom: 10px;
+}
+
+.auth-card input {
+    width: 80%;
+    padding: 10px;
+    margin: 20px 0;
+    border: 1px solid #ff66aa;
+    border-radius: 30px;
+    text-align: center;
+}
+
+.auth-card button {
+    background: #ff66aa;
+    color: white;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.game-header {
+    background: rgba(255,208,232,0.95);
+    padding: 10px;
+    border-radius: 15px;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.stats {
+    display: flex;
+    gap: 15px;
+}
+
+.arena {
+    background: rgba(255,208,232,0.95);
+    border-radius: 20px;
+    min-height: 400px;
+    position: relative;
+    padding: 20px;
+    margin-bottom: 15px;
+}
+
+.start-message {
+    text-align: center;
+    padding-top: 150px;
+    color: #cc0066;
+}
+
+.target {
+    width: 70px;
+    height: 70px;
+    background: #ff2244;
+    border-radius: 50%;
+    cursor: pointer;
+    position: absolute;
+    border: 3px solid white;
+}
+
+.target.fake {
+    background: #6688ff;
+}
+
+.target.fake::after {
+    content: "X";
+    position: absolute;
+    font-size: 40px;
+    font-weight: bold;
+    color: white;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.game-controls {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+}
+
+.btn-start, .btn-logout, .diff-btn {
+    background: #ff66aa;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.btn-logout {
+    background: #cc6699;
+}
+
+.difficulty-selector {
+    background: rgba(255,204,224,0.95);
+    padding: 5px 10px;
+    border-radius: 30px;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.diff-btn {
+    background: white;
+    color: #cc0066;
+}
+
+.diff-btn.active {
+    background: #ff3388;
+    color: white;
+}
+
+.leaderboard {
+    background: #ffd0e8;
+    padding: 10px;
+    border-radius: 15px;
+}
+
+.leaderboard h3 {
+    text-align: center;
+    color: #cc0066;
+    margin-bottom: 10px;
+}
+
+.leaderboard ol {
+    padding-left: 30px;
+    max-height: 120px;
+    overflow-y: auto;
+}
